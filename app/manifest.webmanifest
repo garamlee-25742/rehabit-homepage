@@ -1,0 +1,16 @@
+{
+  "name": "Rehabit Band",
+  "short_name": "Rehabit Band",
+  "description": "리해빗 근전도 밴드를 폰에서 연결하고 보는 앱 (시험용)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F16",
+  "theme_color": "#0B0F16",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
