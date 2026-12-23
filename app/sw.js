@@ -1,5 +1,5 @@
 // Rehabit Band 앱: 새 판을 먼저 받고, 연결이 없을 때만 저장해 둔 것을 씀
-const CACHE = 'rehabit-band-v1';
+const CACHE = 'rehabit-band-v2';
 const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
